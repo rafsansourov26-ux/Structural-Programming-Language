@@ -5,3 +5,6 @@
 *.out
 main
 Employee Assignment/main
+
+# Runtime generated files
+Snake Game Assignment/highscore.txt
