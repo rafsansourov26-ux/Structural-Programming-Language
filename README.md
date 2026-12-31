@@ -10,7 +10,7 @@ This repository contains my C programming lab codes, assignment tasks, and term 
   * Basic practice problems and lab tasks (Data types, Loops, GCD, LCM, Factorial, Fibonacci, etc.).
   * Assignment problem sets (`01.c` to `25.c` and `Assignment-1-cse-1134-sec.c`).
 
-* **`project/`**
+* **`Employee Assignment/`**
   * Term Project: **Organisation Management System** (`main.c`).
 
 ---
@@ -33,9 +33,9 @@ A menu-driven console application in C to keep track of organisations and their 
 
 ### How to Compile and Run
 
-1. Open a terminal and go into the `project` directory:
+1. Open a terminal and go into the `Employee Assignment` folder:
    ```bash
-   cd project
+   cd "Employee Assignment"
    ```
 
 2. Compile the code using GCC:
